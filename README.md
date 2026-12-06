@@ -8,9 +8,9 @@ An institutional-grade, open-source archive of cleaned, standardized, and valida
 - **Symbol:** `ZILUSDT`
 - **Market:** Binance Spot
 - **Timeframe:** 1 Minute (`1m`)
-- **Total Months:** `94` months
-- **Total Candles:** `4,084,847` 1-minute candles
-- **Historical Range:** `2019-02-19 11:04:00` to `2026-11-28 23:59:00` (UTC)
+- **Total Months:** `95` months
+- **Total Candles:** `4,092,047` 1-minute candles
+- **Historical Range:** `2019-02-19 11:04:00` to `2026-12-05 23:59:00` (UTC)
 - **Schema:** `timestamp, datetime_utc, open, high, low, close, volume, quote_volume, trade_count, taker_buy_volume, taker_buy_quote_volume`
 
 ---
@@ -33,7 +33,7 @@ Load any month directly from GitHub's raw CDN without cloning the repository:
 ```python
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/parshant231234-eng/ZILUSDT-Historical-Data/main/1m/2026/11/ZILUSDT_1m_2026-11.csv"
+url = "https://raw.githubusercontent.com/parshant231234-eng/ZILUSDT-Historical-Data/main/1m/2026/12/ZILUSDT_1m_2026-12.csv"
 df = pd.read_csv(url)
 print(df.head())
 ```
